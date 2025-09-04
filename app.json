@@ -1,0 +1,52 @@
+{
+  "name": "Enterprise Admin Console",
+  "description": "A web-based admin console for enterprise customers with user management and SSO capabilities",
+  "repository": "https://github.com/yourusername/enterprise-admin-console",
+  "logo": "https://via.placeholder.com/150x150/1976d2/ffffff?text=EA",
+  "keywords": [
+    "enterprise",
+    "admin",
+    "console",
+    "sso",
+    "user-management",
+    "nodejs",
+    "react",
+    "mongodb"
+  ],
+  "env": {
+    "NODE_ENV": {
+      "description": "Environment",
+      "value": "production"
+    },
+    "JWT_SECRET": {
+      "description": "Secret key for JWT tokens",
+      "generator": "secret"
+    },
+    "JWT_REFRESH_SECRET": {
+      "description": "Secret key for JWT refresh tokens",
+      "generator": "secret"
+    },
+    "CLIENT_URL": {
+      "description": "Frontend URL",
+      "value": "https://your-app-name.herokuapp.com"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "addons": [
+    {
+      "plan": "mongolab:sandbox",
+      "as": "MONGODB"
+    }
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+}
+
